@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>OwensWigCoin — $OWIG</title>
+  <meta name="description" content="$OWIG — supporting Candace Owens. All proceeds go to Candace Owens."/>
+  <style>
+    :root{
+      --bg:#0b0f16; --card:#0f1720; --accent:#ffd700; --muted:#9aa4b2;
+      --glass: rgba(255,255,255,0.03);
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0; background:
+      radial-gradient(1200px 400px at 10% 10%, rgba(255,215,0,0.03), transparent 8%),
+      radial-gradient(800px 300px at 90% 90%, rgba(255,255,255,0.02), transparent 10%),
+      var(--bg); color:#e6eef6; -webkit-font-smoothing:antialiased;}
+    .wrap{max-width:1100px;margin:40px auto;padding:24px}
+    header{display:flex;align-items:center;justify-content:space-between;margin-bottom:28px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .logo{
+      width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,var(--accent),#ff9f1c);
+      display:flex;align-items:center;justify-content:center;color:#08111a;font-weight:800;font-size:18px;
+      box-shadow:0 6px 18px rgba(0,0,0,0.6);
+    }
+    h1{margin:0;font-size:28px;letter-spacing:-0.5px}
+    p.lead{margin:6px 0 0;color:var(--muted)}
+    .actions{display:flex;gap:10px}
+    .btn{background:var(--accent);color:#08111a;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:700}
+    .ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);padding:8px 12px;border-radius:10px;color:var(--muted);text-decoration:none}
+    main{display:grid;grid-template-columns:1fr 380px;gap:24px;align-items:start}
+    .hero{background:var(--card);padding:22px;border-radius:14px;box-shadow:0 8px 30px rgba(2,6,23,0.6)}
+    .hero h2{margin:0 0 8px;font-size:22px}
+    .card{background:var(--glass);padding:18px;border-radius:12px;border:1px solid rgba(255,255,255,0.02);margin-bottom:16px}
+    .statgrid{display:flex;gap:12px;margin-top:12px}
+    .stat{flex:1;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:12px;border-radius:10px;text-align:center}
+    .small{font-size:13px;color:var(--muted)}
+    aside{position:relative}
+    .video-wrap{background:#000;border-radius:12px;overflow:hidden;border:1px solid rgba(255,255,255,0.03)}
+    iframe{width:100%;height:220px;border:0;display:block}
+    footer{margin-top:28px;color:var(--muted);font-size:13px;text-align:center}
+    @media (max-width:900px){
+      main{grid-template-columns:1fr; }
+      iframe{height:200px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo">OW</div>
+        <div>
+          <h1>OwensWigCoin <small style="color:var(--muted);font-weight:600">($OWIG)</small></h1>
+          <p class="lead">All proceeds go to Candace Owens — support the legal fight.</p>
+        </div>
+      </div>
+      <div class="actions">
+        <a class="btn" id="buyBtn" href="#" target="_blank" rel="noopener">Buy $OWIG</a>
+        <a class="ghost" href="https://x.com/OwensWigCoin" target="_blank" rel="noopener">@OwensWigCoin</a>
+      </div>
+    </header>
+
+    <main>
+      <section>
+        <div class="hero card">
+          <h2>Support the case — power the movement</h2>
+          <p class="small">OwensWigCoin is a community token dedicated to funding Candace Owens' legal efforts. 100% of proceeds will be directed to Candace Owens per the project's public statement.</p>
+
+          <div style="margin-top:16px" class="card">
+            <strong>About the coin</strong>
+            <p class="small" style="margin-top:8px">Token launch info, token contract, DEX links, and proof of transfers will be posted here. Replace the "Buy" button link with your DEX link when live.</p>
+          </div>
+
+          <div class="statgrid">
+            <div class="stat">
+              <div style="font-size:18px;font-weight:700">$OWIG</div>
+              <div class="small">Symbol</div>
+            </div>
+            <div class="stat">
+              <div style="font-size:18px;font-weight:700">100%</div>
+              <div class="small">Proceeds donated</div>
+            </div>
+            <div class="stat">
+              <div style="font-size:18px;font-weight:700">Trusted</div>
+              <div class="small">Verified updates</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <strong>Clip & Tweet</strong>
+          <p class="small" style="margin-top:8px">Below you can embed your clip or paste the tweet embed code you post on X. If you uploaded your clip to YouTube, replace the iframe src with your YouTube embed URL.</p>
+
+          <!-- Option A: YouTube embed (replace VIDEO_ID) -->
+          <div class="video-wrap" style="margin-top:12px">
+            <!-- Replace VIDEO_ID with your uploaded clip's YouTube ID or leave as placeholder -->
+            <iframe id="clipFrame" src="https://www.youtube.com/embed/VIDEO_ID?rel=0" allowfullscreen></iframe>
+          </div>
+
+          <!-- Option B: Tweet embed
+               Replace the comment below with the tweet embed HTML from publish.twitter.com
+               Example: <blockquote class="twitter-tweet"><a href="https://twitter.com/USER/status/POSTID"></a></blockquote>
+               and include the script at the end of the page. -->
+          <div id="tweetEmbed" style="margin-top:12px"></div>
+        </div>
+
+      </section>
+
+      <aside>
+        <div class="card">
+          <strong>Quick links</strong>
+          <ul style="padding-left:16px;margin-top:10px;color:var(--muted)">
+            <li><a href="https://x.com/OwensWigCoin" style="color:inherit">X / Twitter</a></li>
+            <li><a id="clipLink" href="#" style="color:inherit">Direct clip link (paste your clip URL)</a></li>
+            <li><a href="#" style="color:inherit">Token contract (add later)</a></li>
+          </ul>
+        </div>
+
+        <div class="card" style="margin-top:12px">
+          <strong>Legal / Transparency</strong>
+          <p class="small" style="margin-top:8px">Make sure you have consent to route proceeds to Candace Owens and keep transparent proof of transfers. This page is a landing page template — add donation proof and legal docs here.</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <div>© OwensWigCoin — token project. This is a community project. Replace placeholder links and make sure proceeds routing is legally set up.</div>
+    </footer>
+  </div>
+
+  <!-- Optional: Twitter widgets loader (required if you paste a tweet embed) -->
+  <script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+
+  <script>
+    // Replace these placeholders after deploy:
+    // - clip: if using YouTube, replace VIDEO_ID in iframe src
+    // - buy link: replace href="#" in #buyBtn with your DEX link
+    // - tweet embed: paste embed HTML into #tweetEmbed container
+    // Quick helper: if user clicks Buy before link set, it copies a placeholder message.
+    document.getElementById('buyBtn').addEventListener('click', function(e){
+      if(this.getAttribute('href') === '#'){
+        e.preventDefault();
+        navigator.clipboard && navigator.clipboard.writeText('OWIG BUY LINK COMING SOON').then(()=>{
+          alert('Buy link not set — placeholder copied to clipboard. Replace the buy button href in index.html to your DEX link.');
+        }, ()=> alert('Buy link not set — please edit index.html to add your DEX link.'));
+      }
+    });
+  </script>
+</body>
+</html>
